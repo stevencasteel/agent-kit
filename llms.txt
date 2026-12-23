@@ -1,0 +1,10 @@
+# Agent Kit
+
+- [Setup](INSTALL.md) — install both kits when requested.
+- [Start](START.md) — roles, ownership and task workflow.
+- [Director](guides/director.md) — decisions and escalation.
+- [GitHub](guides/github.md) — issues, dependencies and separate asset threads.
+- [Waiting](guides/waiting.md) — timers and ready work.
+- [Images](guides/images.md) — authorized production.
+- [Recovery](guides/recovery.md) — verification and handoffs.
+- [Templates](templates/README.md) — short records.

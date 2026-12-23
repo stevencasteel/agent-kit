@@ -1,0 +1,1 @@
+Follow https://github.com/stevencasteel/agent-kit/blob/main/INSTALL.md

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "start": "START.md",
+  "install": "INSTALL.md",
+  "guides": [
+    "guides/director.md",
+    "guides/github.md",
+    "guides/images.md",
+    "guides/recovery.md",
+    "guides/waiting.md"
+  ],
+  "templates": "templates/README.md",
+  "refresh": "tools/refresh-kits.mjs"
+}
