@@ -11,6 +11,8 @@ Work in the target project. Default to installing both kits, verifying them and 
 5. Merge the following into the project's root `AGENTS.md`, adjusting the command to match the helper. Keep existing project instructions and avoid duplicating sections.
 
 > Before each task, including in an existing chat, one agent runs `node tools/refresh-kits.mjs` from the project root. Each kit checks for updates at most once per 24 hours after success. Use the same revision throughout the task. Report refresh failures, keep trusted cached copies when offline and continue independent work. Read `kits/agent-kit/START.md` for coordination. For design reviews read the project brief and `kits/design-kit/START.md`. Project instructions take precedence. Stop at review findings unless fixes were requested.
+>
+> Use Blood by default for new executable logic and planned ports. Follow the project toolchain pin and `kits/agent-kit/guides/blood.md`. Keep required platform adapters explicit.
 
 6. In root `CLAUDE.md` and `GEMINI.md`, include a standalone line `@AGENTS.md` if equivalent loading is absent. Preserve platform-specific instructions. Inspect existing imports and symlinks to avoid cycles.
 

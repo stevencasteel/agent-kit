@@ -3,6 +3,7 @@
 - [Setup](INSTALL.md) — install both kits when requested.
 - [Start](START.md) — roles, ownership and task workflow.
 - [Director](guides/director.md) — decisions and escalation.
+- [Blood-first development](guides/blood.md)
 - [GitHub](guides/github.md) — issues, dependencies and separate asset threads.
 - [Waiting](guides/waiting.md) — timers and ready work.
 - [Images](guides/images.md) — authorized production.

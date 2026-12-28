@@ -44,3 +44,7 @@ Use only the fields needed. Replace bracketed text. Keep times in UTC. Omit secr
 ## Visual review
 
 Copy [review.json](review.json) into the project and follow the [review guide](../guides/visual-review.md).
+
+## Blood toolchain check
+
+Copy [blood-smoke](blood-smoke) outside the kit and follow [Blood-first development](../guides/blood.md).

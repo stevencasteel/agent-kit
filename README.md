@@ -15,6 +15,7 @@ The [installer instructions](INSTALL.md) set up both kits and request a first de
 Start with [START.md](START.md). Read the guide relevant to the task.
 
 - [Director and decisions](guides/director.md)
+- [Blood-first development](guides/blood.md)
 - [GitHub coordination](guides/github.md)
 - [Timers and available work](guides/waiting.md)
 - [Image production](guides/images.md)
