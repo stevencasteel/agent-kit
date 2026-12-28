@@ -6,5 +6,6 @@ Read the project brief and instructions first. Preserve its existing roles, work
 2. For coordinated work, identify one [director](guides/director.md). Confirm who owns each task, shared file and exclusive resource. Use [GitHub](guides/github.md) where the project already authorizes it.
 3. Start the highest-priority ready work. If blocked, [set a wake-up and do independent work](guides/waiting.md). Follow the [image workflow](guides/images.md) for authorized renders.
 4. Verify the deliverable in context. [Hand off or recover](guides/recovery.md) with the revision, evidence, unresolved risks and next action. Report material outcomes to the owner.
+   For visual feedback or cross-machine reproduction, use the [visual review guide](guides/visual-review.md).
 
 Keep project-specific decisions in the project. Use [templates](templates/README.md) when they save effort. Skip coordination overhead that adds no value to a solo task.

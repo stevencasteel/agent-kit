@@ -7,6 +7,7 @@
     "guides/github.md",
     "guides/images.md",
     "guides/recovery.md",
+    "guides/visual-review.md",
     "guides/waiting.md"
   ],
   "templates": "templates/README.md",

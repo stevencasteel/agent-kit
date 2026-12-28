@@ -6,5 +6,6 @@
 - [GitHub](guides/github.md) — issues, dependencies and separate asset threads.
 - [Waiting](guides/waiting.md) — timers and ready work.
 - [Images](guides/images.md) — authorized production.
+- [Visual direction and replay](guides/visual-review.md) — selections, evidence and tooling roadmap.
 - [Recovery](guides/recovery.md) — verification and handoffs.
 - [Templates](templates/README.md) — short records.

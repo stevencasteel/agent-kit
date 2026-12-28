@@ -18,6 +18,7 @@ Start with [START.md](START.md). Read the guide relevant to the task.
 - [GitHub coordination](guides/github.md)
 - [Timers and available work](guides/waiting.md)
 - [Image production](guides/images.md)
+- [Visual direction and replay](guides/visual-review.md)
 - [Handoffs, verification and recovery](guides/recovery.md)
 - [Copyable templates](templates/README.md)
 

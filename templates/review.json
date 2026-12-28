@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "dialogue-01-profile",
+  "revision": "<commit>",
+  "assetRevision": "<mesh digest>",
+  "take": "dialogue-01",
+  "clock": { "sample": 72000, "sampleRateHz": 48000 },
+  "camera": "profile",
+  "selection": {
+    "object": "speaker.lowerLip",
+    "normalizedXYWH": [0.32, 0.58, 0.16, 0.09]
+  },
+  "evidence": {
+    "reference": "reference.png",
+    "candidate": "candidate.png",
+    "overlay": "overlay.png"
+  },
+  "note": "Lower lip crosses the teeth during closure.",
+  "acceptance": "Verify clearance at the marked sample and through the transition.",
+  "owner": "<agent>",
+  "status": "review"
+}

@@ -40,3 +40,7 @@ Use only the fields needed. Replace bracketed text. Keep times in UTC. Omit secr
     Last verified revision and paths / remaining risks
     Active jobs and last observation / next check / permissions needed
     Next safe action / what must not be repeated
+
+## Visual review
+
+Copy [review.json](review.json) into the project and follow the [review guide](../guides/visual-review.md).
