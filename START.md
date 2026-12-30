@@ -11,3 +11,23 @@ For implementation, default to [Blood-first development](guides/blood.md). Check
    For visual feedback or cross-machine reproduction, use the [visual review guide](guides/visual-review.md).
 
 Keep project-specific decisions in the project. Use [templates](templates/README.md) when they save effort. Skip coordination overhead that adds no value to a solo task.
+
+## Automatic task reporting
+
+When the project authorizes Control Room reporting and provides
+`tools/report-progress.mjs`, each independently assigned agent owns its own
+stable slot. Include the first report in the normal refresh without waiting
+for a reminder. Run from the project root with the project's identity and issue.
+
+```sh
+node tools/refresh-kits.mjs --report working "Agent name" 123 "Short safe task"
+```
+
+Repeat with `checkpoint` at milestones and about every ten minutes of active
+work when practical, `blocked` when stuck, `idle` when pausing, and `finished`
+after verification before handoff. Only working refreshes the kits. Use one
+lead report for helpers sharing an assignment. Never publish prompts, logs,
+private paths or secrets. Respect read-only tasks and project restrictions.
+If publishing fails, continue safe work, retry at the next event and disclose
+the gap. Never run a keepalive to simulate activity. Plain refresh stays local
+apart from fetching the kits.

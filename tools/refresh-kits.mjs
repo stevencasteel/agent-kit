@@ -59,11 +59,33 @@ function refresh(name) {
   console.log(name, run('rev-parse', '--short', 'HEAD'), action)
 }
 
-for (const name of ['agent-kit', 'design-kit']) {
-  try {
-    refresh(name)
-  } catch (err) {
-    console.error(name, err.message)
+const [flag, state, agent, issue, task, ...extra] = process.argv.slice(2)
+const reporting = flag === '--report'
+if (!reporting || state === 'working') {
+  for (const name of ['agent-kit', 'design-kit']) {
+    try {
+      refresh(name)
+    } catch (err) {
+      console.error(name, err.message)
+      process.exitCode = 1
+    }
+  }
+}
+
+// Plain refreshes never publish. Projects supply their own trusted adapter.
+if (reporting) {
+  if (!['working', 'checkpoint', 'blocked', 'idle', 'finished'].includes(state) ||
+      !agent || !issue || !task || extra.length) {
+    console.error('Expected --report STATE AGENT ISSUE TASK')
     process.exitCode = 1
+  } else {
+    try {
+      execFileSync(process.execPath, [join(root, 'tools', 'report-progress.mjs'),
+        state === 'checkpoint' ? 'working' : state, agent, issue, task],
+        { cwd: root, stdio: 'inherit', timeout: 30000 })
+    } catch {
+      console.error('Progress not confirmed. Continue independent work and report the gap.')
+      process.exitCode = 1
+    }
   }
 }
